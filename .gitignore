@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Environment & local runtime data
+.env
+.env*
+data/
+
+# Databases & private keys
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+
+# OS & Python cache
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/

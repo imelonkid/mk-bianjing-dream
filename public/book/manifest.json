@@ -1,0 +1,368 @@
+{
+  "version": 2,
+  "id": "mk-bianjing-dream",
+  "title": "汴京遗梦",
+  "subtitle": "北宋风物 3D 交互式水彩立体手账本",
+  "cover": {
+    "id": "cover_front",
+    "title": "精装正面封面 · 宋风靛青亚麻布面",
+    "poem": "汴京遗梦",
+    "width": 864,
+    "height": 1152,
+    "page": {
+      "webp": "pages/cover_front.webp",
+      "png": "pages/cover_front.png"
+    },
+    "calligraphy": "calligraphy/cover_front.png"
+  },
+  "spreads": [
+    {
+      "id": "spread_01_dawn_suburbs",
+      "index": 1,
+      "shortLabel": "晓行",
+      "title": "跨页 01 · 城郊晓行与汴河入城",
+      "poem": "沾衣欲湿杏花雨，吹面不寒杨柳风",
+      "width": 1344,
+      "height": 756,
+      "baseImage": "base/spread_01_dawn_suburbs.webp",
+      "page": {
+        "webp": "pages/spread_01_dawn_suburbs.webp",
+        "png": "pages/spread_01_dawn_suburbs.png"
+      },
+      "calligraphy": "calligraphy/spread_01_dawn_suburbs.png",
+      "cutouts": [
+        {
+          "id": "s01_c01_willow_left",
+          "name": "岸边垂柳",
+          "subtitle": "晨风拂柳",
+          "side": "left",
+          "u": 0.13,
+          "v": 0.78,
+          "width": 1.15,
+          "aspect": 0.7074,
+          "layer": 2,
+          "strutCount": 1,
+          "png": "cutouts/s01_c01_willow_left.png",
+          "webp": "cutouts/s01_c01_willow_left.webp"
+        },
+        {
+          "id": "s01_c02_cottages",
+          "name": "汴郊村舍",
+          "subtitle": "青瓦竹篱",
+          "side": "left",
+          "u": 0.25,
+          "v": 0.66,
+          "width": 1.35,
+          "aspect": 1.4021,
+          "layer": 1,
+          "strutCount": 2,
+          "png": "cutouts/s01_c02_cottages.png",
+          "webp": "cutouts/s01_c02_cottages.webp"
+        },
+        {
+          "id": "s01_c03_donkey_merchant",
+          "name": "晓行商旅",
+          "subtitle": "赶驴挑担",
+          "side": "left",
+          "u": 0.27,
+          "v": 0.86,
+          "width": 1.05,
+          "aspect": 2.6939,
+          "layer": 3,
+          "strutCount": 1,
+          "png": "cutouts/s01_c03_donkey_merchant.png",
+          "webp": "cutouts/s01_c03_donkey_merchant.webp"
+        },
+        {
+          "id": "s01_c04_tea_pavilion",
+          "name": "河畔茶亭",
+          "subtitle": "朱旗茅舍",
+          "side": "right",
+          "u": 0.57,
+          "v": 0.72,
+          "width": 0.95,
+          "aspect": 1.2461,
+          "layer": 2,
+          "strutCount": 1,
+          "png": "cutouts/s01_c04_tea_pavilion.png",
+          "webp": "cutouts/s01_c04_tea_pavilion.webp"
+        },
+        {
+          "id": "s01_c05_riverboats",
+          "name": "汴河乌篷",
+          "subtitle": "撑篙泊岸",
+          "side": "right",
+          "u": 0.73,
+          "v": 0.84,
+          "width": 1.45,
+          "aspect": 2.3326,
+          "layer": 3,
+          "strutCount": 2,
+          "png": "cutouts/s01_c05_riverboats.png",
+          "webp": "cutouts/s01_c05_riverboats.webp"
+        }
+      ]
+    },
+    {
+      "id": "spread_02_rainbow_bridge",
+      "index": 2,
+      "shortLabel": "虹桥",
+      "title": "跨页 02 · 汴水虹桥与舟车辐辏",
+      "poem": "烟柳画桥，风帘翠幕，参差十万人家",
+      "width": 1344,
+      "height": 756,
+      "baseImage": "base/spread_02_rainbow_bridge.webp",
+      "page": {
+        "webp": "pages/spread_02_rainbow_bridge.webp",
+        "png": "pages/spread_02_rainbow_bridge.png"
+      },
+      "calligraphy": "calligraphy/spread_02_rainbow_bridge.png",
+      "cutouts": [
+        {
+          "id": "s02_c01_teahouse_left",
+          "name": "桥头茶肆",
+          "subtitle": "临水歇脚",
+          "side": "left",
+          "u": 0.13,
+          "v": 0.65,
+          "width": 1.18,
+          "aspect": 1.3462,
+          "layer": 1,
+          "strutCount": 1,
+          "png": "cutouts/s02_c01_teahouse_left.png",
+          "webp": "cutouts/s02_c01_teahouse_left.webp"
+        },
+        {
+          "id": "s02_c02_willow_front",
+          "name": "河岸老柳",
+          "subtitle": "临渊斜枝",
+          "side": "left",
+          "u": 0.4,
+          "v": 0.89,
+          "width": 0.95,
+          "aspect": 1.4363,
+          "layer": 3,
+          "strutCount": 1,
+          "png": "cutouts/s02_c02_willow_front.png",
+          "webp": "cutouts/s02_c02_willow_front.webp"
+        },
+        {
+          "id": "s02_c03_rainbow_bridge",
+          "name": "汴水虹桥",
+          "subtitle": "飞虹跨波",
+          "side": "center",
+          "u": 0.5,
+          "v": 0.64,
+          "width": 3.15,
+          "aspect": 2.2434,
+          "layer": 2,
+          "strutCount": 2,
+          "png": "cutouts/s02_c03_rainbow_bridge.png",
+          "webp": "cutouts/s02_c03_rainbow_bridge.webp"
+        },
+        {
+          "id": "s02_c04_cargo_barge",
+          "name": "放桅漕船",
+          "subtitle": "穿桥搏浪",
+          "side": "right",
+          "u": 0.66,
+          "v": 0.86,
+          "width": 1.52,
+          "aspect": 1.7343,
+          "layer": 3,
+          "strutCount": 2,
+          "png": "cutouts/s02_c04_cargo_barge.png",
+          "webp": "cutouts/s02_c04_cargo_barge.webp"
+        },
+        {
+          "id": "s02_c05_dock_stall",
+          "name": "码头货摊",
+          "subtitle": "布棚商贾",
+          "side": "right",
+          "u": 0.86,
+          "v": 0.68,
+          "width": 1.05,
+          "aspect": 2.1102,
+          "layer": 2,
+          "strutCount": 1,
+          "png": "cutouts/s02_c05_dock_stall.png",
+          "webp": "cutouts/s02_c05_dock_stall.webp"
+        }
+      ]
+    },
+    {
+      "id": "spread_03_sunyang_tavern",
+      "index": 3,
+      "shortLabel": "正店",
+      "title": "跨页 03 · 孙羊正店与繁华市井",
+      "poem": "且将新火试新茶，诗酒趁年华",
+      "width": 1344,
+      "height": 756,
+      "baseImage": "base/spread_03_sunyang_tavern.webp",
+      "page": {
+        "webp": "pages/spread_03_sunyang_tavern.webp",
+        "png": "pages/spread_03_sunyang_tavern.png"
+      },
+      "calligraphy": "calligraphy/spread_03_sunyang_tavern.png",
+      "cutouts": [
+        {
+          "id": "s03_c01_scholar_tree",
+          "name": "街口古槐",
+          "subtitle": "浓荫覆瓦",
+          "side": "left",
+          "u": 0.12,
+          "v": 0.65,
+          "width": 1.08,
+          "aspect": 0.7609,
+          "layer": 2,
+          "strutCount": 1,
+          "png": "cutouts/s03_c01_scholar_tree.png",
+          "webp": "cutouts/s03_c01_scholar_tree.webp"
+        },
+        {
+          "id": "s03_c02_market_shop",
+          "name": "临街铺面",
+          "subtitle": "茶香灯暖",
+          "side": "left",
+          "u": 0.21,
+          "v": 0.79,
+          "width": 1.22,
+          "aspect": 1.1697,
+          "layer": 3,
+          "strutCount": 1,
+          "png": "cutouts/s03_c02_market_shop.png",
+          "webp": "cutouts/s03_c02_market_shop.webp"
+        },
+        {
+          "id": "s03_c03_street_pedestrians",
+          "name": "市井行人",
+          "subtitle": "独轮货车",
+          "side": "left",
+          "u": 0.39,
+          "v": 0.77,
+          "width": 0.95,
+          "aspect": 2.3238,
+          "layer": 3,
+          "strutCount": 1,
+          "png": "cutouts/s03_c03_street_pedestrians.png",
+          "webp": "cutouts/s03_c03_street_pedestrians.webp"
+        },
+        {
+          "id": "s03_c04_sunyang_tavern",
+          "name": "孙羊正店",
+          "subtitle": "重楼画阁",
+          "side": "right",
+          "u": 0.72,
+          "v": 0.74,
+          "width": 2.15,
+          "aspect": 1.2316,
+          "layer": 1,
+          "strutCount": 2,
+          "png": "cutouts/s03_c04_sunyang_tavern.png",
+          "webp": "cutouts/s03_c04_sunyang_tavern.webp"
+        },
+        {
+          "id": "s03_c05_cailou_archway",
+          "name": "彩楼欢门",
+          "subtitle": "竹扎结彩",
+          "side": "right",
+          "u": 0.66,
+          "v": 0.83,
+          "width": 1.12,
+          "aspect": 0.9437,
+          "layer": 3,
+          "strutCount": 2,
+          "png": "cutouts/s03_c05_cailou_archway.png",
+          "webp": "cutouts/s03_c05_cailou_archway.webp"
+        }
+      ]
+    },
+    {
+      "id": "spread_04_city_gate_caravan",
+      "index": 4,
+      "shortLabel": "暮归",
+      "title": "跨页 04 · 城门暮色与驼队出关",
+      "poem": "斜阳古道柳依依，晚市归人踏月迟",
+      "width": 1344,
+      "height": 756,
+      "baseImage": "base/spread_04_city_gate_caravan.webp",
+      "page": {
+        "webp": "pages/spread_04_city_gate_caravan.webp",
+        "png": "pages/spread_04_city_gate_caravan.png"
+      },
+      "calligraphy": "calligraphy/spread_04_city_gate_caravan.png",
+      "cutouts": [
+        {
+          "id": "s04_c01_city_gate",
+          "name": "汴京城楼",
+          "subtitle": "重檐巍城",
+          "side": "left",
+          "u": 0.32,
+          "v": 0.72,
+          "width": 2.15,
+          "aspect": 1.2106,
+          "layer": 1,
+          "strutCount": 2,
+          "png": "cutouts/s04_c01_city_gate.png",
+          "webp": "cutouts/s04_c01_city_gate.webp"
+        },
+        {
+          "id": "s04_c02_camel_caravan",
+          "name": "西域驼队",
+          "subtitle": "穿城出关",
+          "side": "center",
+          "u": 0.5,
+          "v": 0.79,
+          "width": 1.88,
+          "aspect": 4.5511,
+          "layer": 3,
+          "strutCount": 2,
+          "png": "cutouts/s04_c02_camel_caravan.png",
+          "webp": "cutouts/s04_c02_camel_caravan.webp"
+        },
+        {
+          "id": "s04_c03_willow_moat",
+          "name": "护城垂柳",
+          "subtitle": "暮风依依",
+          "side": "right",
+          "u": 0.65,
+          "v": 0.64,
+          "width": 0.92,
+          "aspect": 0.8654,
+          "layer": 2,
+          "strutCount": 1,
+          "png": "cutouts/s04_c03_willow_moat.png",
+          "webp": "cutouts/s04_c03_willow_moat.webp"
+        },
+        {
+          "id": "s04_c04_stone_bridge",
+          "name": "城濠石桥",
+          "subtitle": "拱影横波",
+          "side": "right",
+          "u": 0.81,
+          "v": 0.63,
+          "width": 1.05,
+          "aspect": 2.6189,
+          "layer": 1,
+          "strutCount": 1,
+          "png": "cutouts/s04_c04_stone_bridge.png",
+          "webp": "cutouts/s04_c04_stone_bridge.webp"
+        },
+        {
+          "id": "s04_c05_lantern_stall",
+          "name": "暮市灯摊",
+          "subtitle": "暖灯留客",
+          "side": "right",
+          "u": 0.78,
+          "v": 0.84,
+          "width": 1.08,
+          "aspect": 1.4991,
+          "layer": 3,
+          "strutCount": 1,
+          "png": "cutouts/s04_c05_lantern_stall.png",
+          "webp": "cutouts/s04_c05_lantern_stall.webp"
+        }
+      ]
+    }
+  ]
+}

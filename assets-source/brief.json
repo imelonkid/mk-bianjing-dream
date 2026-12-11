@@ -1,0 +1,82 @@
+{
+  "project": "mk-bianjing-dream",
+  "preset": "single",
+  "default_model": "gemini-nano-banana-3",
+  "style_guide": {
+    "art_style": "flat top-down flatbed scan of an open two-page hand-drawn artist sketchbook spread, inspired by Song-dynasty Along the River During the Qingming Festival (Qingming Shanghe Tu), combining expressive fine fountain-pen dark-sepia ink urban sketching linework, faint graphite construction lines, and translucent light watercolor washes with organic pigment blooms, soft feathered water edges, and generous unpainted paper highlights",
+    "color_palette": "warm ivory cold-press watercolor paper (#F5EFE2), muted celadon and willow green, warm ochre and burnt sienna timber, soft Prussian indigo and river teal wash, slate-gray tiled roofs, sparse muted vermilion cinnabar accents",
+    "lighting": "even flat flatbed-scanner illumination across the paper surface, soft luminous morning daylight mood painted in watercolor",
+    "negative_rules": "no 3D perspective book mockup, no table surface, no hands, no pens or brushes lying on paper, no gibberish Chinese or English text, no digital vector flatness, no photorealism, no heavy black borders, no oversaturated neon",
+    "prompt_suffix": "edge-to-edge full-bleed flat 2-page watercolor paper spread with subtle fine paper grain and a delicate vertical center book-spine crease at exact center, clean readable silhouettes for foreground architecture trees boats and figures, authentic handmade sketchbook aesthetic, museum-grade ink and watercolor illustration"
+  },
+  "subjects": [
+    {
+      "name": "sketchbook_format",
+      "description": "Flat 16:9 full-bleed scanned open two-page sketchbook spread on warm ivory cold-press watercolor paper with a subtle vertical center spine crease, tiny hand-painted watercolor palette swatch dabs in one upper margin, and a small muted vermilion square seal stamp in the lower corner."
+    },
+    {
+      "name": "song_architecture",
+      "description": "Authentic Northern Song dynasty timber-frame architecture with upturned slate-gray clay tile eaves, wooden lattice windows, woven bamboo awnings, willow-shaded courtyards, and stone embankments rendered in crisp fountain-pen ink with transparent watercolor washes."
+    }
+  ],
+  "items": [
+    {
+      "id": "spread_01_dawn_suburbs",
+      "title": "跨页 01 · 城郊晓行与汴河入城（定妆基准）",
+      "kind": "single",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "subject_prompt": "Flat top-down scan of an open two-page sketchbook spread depicting Dawn in the Suburbs and Entering the Bian River in classic oblique aerial scroll perspective. Left page: a winding dirt country lane entering from the lower-left framed by two graceful weeping willow trees with airy celadon washes, rustic Song-dynasty timber cottages with slate-gray tiled roofs and bamboo fences, and lively miniature figures of a merchant leading two laden donkeys and a porter carrying shoulder baskets. Top-left margin has three tiny loose watercolor swatch dabs and faint pencil thumbnail sketches of willow leaves. Right page: the winding Bian River rendered in translucent pale indigo-teal wash curving across the page, two distinct wooden Song-dynasty riverboats moored to wooden pilings with boatmen handling bamboo poles, a cozy riverside thatched tea pavilion with a small muted vermilion cloth banner, a small timber footbridge crossing a creek, and distant courtyard rooftops dissolving into airy unpainted paper morning mist in the upper third. Clear visual separation between hero trees, cottages, boats, and figures so each element reads cleanly against soft watercolor grounds.",
+      "refs": [],
+      "output": "raw/spread_01_dawn_suburbs.png"
+    },
+    {
+      "id": "spread_02_rainbow_bridge",
+      "title": "跨页 02 · 汴水虹桥与舟车辐辏",
+      "kind": "single",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "subject_prompt": "Flat top-down scan of an open two-page sketchbook spread depicting the iconic Song-dynasty wooden arched Rainbow Bridge (Hongqiao) spanning boldly across the center spine fold over the Bian River in oblique aerial scroll perspective. Center-spanning hero: the cantilevered woven-timber arch bridge bustling with miniature pedestrians, a sedan chair, parasols, and street vendors lining both parapets. Lower foreground in the river: a large wooden Song-dynasty cargo barge lowering its mast while boatmen brace with long bamboo poles to pass beneath the arch, plus a smaller rowboat nearby. Left bank: riverside tea house on stilts with fluttering muted vermilion banners, willow trees, and onlookers leaning over wooden railings. Right bank: bustling dockside market stalls under canvas awnings, stacked cargo crates, and an angled street leading uphill into soft unpainted misty sky space at the top.",
+      "refs": [
+        "raw/spread_01_dawn_suburbs.png"
+      ],
+      "output": "raw/spread_02_rainbow_bridge.png"
+    },
+    {
+      "id": "spread_03_sunyang_tavern",
+      "title": "跨页 03 · 孙羊正店与繁华市井",
+      "kind": "single",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "subject_prompt": "Flat top-down scan of an open two-page sketchbook spread depicting a bustling Song-dynasty commercial avenue centered around a grand multi-story timber tavern (Zhengdian) in oblique aerial scroll perspective. Left page: a lively flagstone street lined with timber apothecary and silk shops, colorful cloth awnings, hanging paper lanterns, a storyteller stall with seated listeners, street food carts, and a towering old scholar tree arching over the rooftops. Right page: the magnificent two-story Song-dynasty wine tavern with ornate bamboo ceremonial gateway (Cai Lou Huan Men) decorated with warm ochre and muted vermilion silk ribbons, fluttering wine flags, curved slate-gray tiled roofs, guests dining on the second-floor balcony, and bustling wheelbarrows and pedestrians in the courtyard below, with generous unpainted cream paper sky at the top.",
+      "refs": [
+        "raw/spread_01_dawn_suburbs.png"
+      ],
+      "output": "raw/spread_03_sunyang_tavern.png"
+    },
+    {
+      "id": "spread_04_city_gate_caravan",
+      "title": "跨页 04 · 城门暮色与驼队出关",
+      "kind": "single",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "subject_prompt": "Flat top-down scan of an open two-page sketchbook spread depicting a grand Song-dynasty city gate at dusk in oblique aerial scroll perspective. Center-left hero: a towering rammed-earth city wall topped by an imposing double-eaved wooden watchtower pavilion with dark slate tiled roofs and a deep vaulted arched brick gateway. Passing steadily through the gateway onto the right page: a rhythmic camel caravan of four laden Bactrian camels with merchants in traveling cloaks, alongside townsfolk returning home at twilight. Right page: outer-city willow groves, a roadside spice and lantern stall glowing with warm pale amber watercolor light, a stone bridge over the city moat, and soft warm apricot-peach dusk watercolor washes fading gently into unpainted cream paper sky with tiny ink silhouettes of homeward-flying birds.",
+      "refs": [
+        "raw/spread_01_dawn_suburbs.png"
+      ],
+      "output": "raw/spread_04_city_gate_caravan.png"
+    },
+    {
+      "id": "cover_front",
+      "title": "精装正面封面 · 宋风靛青亚麻布面",
+      "kind": "single",
+      "aspect_ratio": "4:5",
+      "image_size": "2K",
+      "subject_prompt": "Flat top-down flatbed scan of a Song-dynasty inspired museum-edition hardcover watercolor sketchbook front cover. Deep muted indigo-slate woven natural linen bookcloth (#2D3C4B) filling the entire frame edge-to-edge with authentic fine cloth weave grain and a subtle vertical debossed bookbinding hinge groove running near the left edge (about 7% from left). Pasted cleanly on the upper-right: a tall narrow vertical title slip (Chinese traditional tiqian) made of warm ivory hand-torn deckle-edged cold-press watercolor paper with a delicate thin dark-sepia double-hairline rectangular border, intentionally LEFT BLANK inside (zero text, zero calligraphy) except for a tiny muted vermilion square seal stamp at the lower end of the slip. Centered in the lower-middle of the indigo cloth cover: a refined horizontal inset card made of the same warm ivory deckle-edged watercolor paper featuring a minimalist poetic ink-and-watercolor miniature vignette matching the reference sketchbook style—one graceful weeping willow branch arching over a solitary wooden Song-dynasty covered riverboat drifting on translucent pale indigo-teal water with generous unpainted paper mist. Even flat scanner lighting, zero 3D book perspective, zero table background, zero text.",
+      "refs": [
+        "raw/spread_01_dawn_suburbs.png"
+      ],
+      "output": "raw/cover_front.png"
+    }
+  ]
+}
